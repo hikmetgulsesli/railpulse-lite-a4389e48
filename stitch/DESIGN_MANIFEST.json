@@ -1,0 +1,24 @@
+[
+  {
+    "screenId": "f7ad325d5b2c43d79a8fd9879b17dc21",
+    "title": "Game Settings - RailPulse Lite",
+    "htmlFile": "f7ad325d5b2c43d79a8fd9879b17dc21.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzVlNDBkYjZiNzQ0ZDRhN2U4OWQ2Yjc4NjA5MzcwZjQ3EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhMzMTU1MjY2NzI0NjA1NjM5MDY5&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/railpulse-lite-a4389e48/stitch/f7ad325d5b2c43d79a8fd9879b17dc21.html",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  },
+  {
+    "screenId": "c1481ad81b5b42c890b3ff12b39608a8",
+    "title": "Gameplay - RailPulse Lite",
+    "htmlFile": "c1481ad81b5b42c890b3ff12b39608a8.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzg5ZDU4ZGJhZWQ2NzRlZWM5OTYxZDYxZGQ0MjdhYzZkEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhMzMTU1MjY2NzI0NjA1NjM5MDY5&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/railpulse-lite-a4389e48/stitch/c1481ad81b5b42c890b3ff12b39608a8.html",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  }
+]

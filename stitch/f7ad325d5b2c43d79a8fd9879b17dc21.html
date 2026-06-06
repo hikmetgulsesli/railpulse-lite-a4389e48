@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RailPulse Lite - Game Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Sora:wght@600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#dbfcff",
+                        "on-error": "#690005",
+                        "on-background": "#e1e1ef",
+                        "outline": "#849495",
+                        "surface-dim": "#11131c",
+                        "secondary-container": "#ff24e4",
+                        "surface-container-low": "#191b24",
+                        "on-primary-container": "#006970",
+                        "surface-bright": "#373943",
+                        "inverse-surface": "#e1e1ef",
+                        "secondary-fixed": "#ffd7f0",
+                        "background": "#11131c",
+                        "surface-container": "#1d1f29",
+                        "surface-container-high": "#282933",
+                        "on-primary-fixed": "#002022",
+                        "tertiary": "#fff4ed",
+                        "on-tertiary-fixed-variant": "#693c00",
+                        "surface": "#11131c",
+                        "tertiary-container": "#ffd1a6",
+                        "on-secondary-container": "#520049",
+                        "on-surface": "#e1e1ef",
+                        "primary-container": "#00f0ff",
+                        "surface-container-highest": "#32343e",
+                        "on-surface-variant": "#b9cacb",
+                        "inverse-on-surface": "#2e303a",
+                        "on-secondary": "#5e0053",
+                        "surface-variant": "#32343e",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#2c1600",
+                        "secondary": "#fface8",
+                        "tertiary-fixed": "#ffdcbd",
+                        "error-container": "#93000a",
+                        "on-tertiary": "#4a2800",
+                        "secondary-fixed-dim": "#fface8",
+                        "inverse-primary": "#006970",
+                        "surface-tint": "#00dbe9",
+                        "on-secondary-fixed": "#3a0033",
+                        "outline-variant": "#3b494b",
+                        "surface-container-lowest": "#0c0e17",
+                        "on-tertiary-container": "#8b5100",
+                        "tertiary-fixed-dim": "#ffb86f",
+                        "primary-fixed-dim": "#00dbe9",
+                        "on-primary-fixed-variant": "#004f54",
+                        "on-primary": "#00363a",
+                        "primary-fixed": "#7df4ff",
+                        "on-secondary-fixed-variant": "#840076",
+                        "error": "#ffb4ab"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-desktop": "32px",
+                        "margin-mobile": "12px",
+                        "unit": "4px",
+                        "hud-padding": "8px",
+                        "gutter": "16px"
+                    },
+                    fontFamily: {
+                        "display-lg-mobile": ["Sora"],
+                        "label-caps": ["JetBrains Mono"],
+                        "display-xl": ["Sora"],
+                        "body-lg": ["JetBrains Mono"],
+                        "headline-md": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "body-md": ["JetBrains Mono"]
+                    },
+                    fontSize: {
+                        "display-lg-mobile": ["36px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "display-xl": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .scanline {
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2));
+            background-size: 100% 4px;
+        }
+        .hud-panel {
+            background-color: rgba(25, 27, 36, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 219, 233, 0.3);
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 8px rgba(0, 219, 233, 0.8);
+        }
+        .neon-glow-secondary {
+            box-shadow: 0 0 8px rgba(255, 172, 232, 0.8);
+        }
+        /* Custom Range Slider Styling */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 8px;
+            border-radius: 0;
+            background: #00dbe9;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(0, 219, 233, 0.8);
+        }
+        input[type=range]::-moz-range-thumb {
+            height: 16px;
+            width: 8px;
+            border-radius: 0;
+            background: #00dbe9;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(0, 219, 233, 0.8);
+            border: none;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 2px;
+            cursor: pointer;
+            background: rgba(0, 219, 233, 0.3);
+        }
+        input[type=range]::-moz-range-track {
+            width: 100%;
+            height: 2px;
+            cursor: pointer;
+            background: rgba(0, 219, 233, 0.3);
+        }
+        /* Custom Checkbox Toggle */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #00dbe9;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: rgba(0, 219, 233, 0.2);
+            border-color: #00dbe9;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: #00dbe9;
+            background-color: #00dbe9;
+            box-shadow: 0 0 8px rgba(0, 219, 233, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface h-screen w-screen overflow-hidden flex items-center justify-center relative font-body-md">
+<!-- Simulated Gameplay Background -->
+<div class="absolute inset-0 z-0 bg-surface-container-highest bg-cover bg-center opacity-30 blur-sm mix-blend-screen" data-alt="A dark, industrial sci-fi tunnel zooming past at high speed. The scene is illuminated by streaks of bright cyan and magenta neon light, creating a sense of rapid motion and arcade-style energy. The environment is metallic and gritty, typical of a futuristic freight rail system. The overall mood is intense, fast-paced, and highly technical."></div>
+<div class="absolute inset-0 z-0 scanline pointer-events-none"></div>
+<!-- Modal Overlay -->
+<div class="absolute inset-0 z-10 bg-background/60 backdrop-blur-sm flex items-center justify-center p-margin-mobile md:p-margin-desktop">
+<!-- Game Settings Panel -->
+<main class="hud-panel w-full max-w-2xl relative flex flex-col pointer-events-auto">
+<!-- Decorative Corners -->
+<div class="absolute top-0 left-0 w-4 h-4 border-t border-l border-primary/50"></div>
+<div class="absolute top-0 right-0 w-4 h-4 border-t border-r border-primary/50"></div>
+<div class="absolute bottom-0 left-0 w-4 h-4 border-b border-l border-primary/50"></div>
+<div class="absolute bottom-0 right-0 w-4 h-4 border-b border-r border-primary/50"></div>
+<!-- Header -->
+<header class="border-b border-primary/20 px-gutter py-hud-padding flex items-center justify-between bg-surface-container-low/40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">tune</span>
+<h1 class="font-headline-md text-headline-md text-primary tracking-widest uppercase">Configuration</h1>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary neon-glow-secondary inline-block animate-pulse"></span>
+                    SYS_PAUSED
+                </div>
+</header>
+<!-- Content Area -->
+<div class="p-gutter flex flex-col gap-8 overflow-y-auto max-h-[716px]">
+<!-- Section: Performance & Speed -->
+<section class="flex flex-col gap-4">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant border-b border-surface-variant pb-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">speed</span> Parameters
+                    </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Difficulty Slider -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center font-label-caps text-label-caps text-primary">
+<span>Threat Level</span>
+<span class="text-secondary" id="difficulty-val">Standard</span>
+</div>
+<input class="w-full appearance-none bg-transparent" id="difficulty-slider" max="3" min="1" type="range" value="2"/>
+<div class="flex justify-between text-[10px] font-label-caps text-on-surface-variant opacity-50 mt-1">
+<span>LITE</span>
+<span>STANDARD</span>
+<span>HARDCORE</span>
+</div>
+</div>
+<!-- Rail Speed Multiplier -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center font-label-caps text-label-caps text-primary">
+<span>Rail Velocity Multiplier</span>
+<span class="text-primary" id="speed-val">1.0x</span>
+</div>
+<input class="w-full appearance-none bg-transparent" id="speed-slider" max="2.0" min="0.5" step="0.1" type="range" value="1.0"/>
+<div class="flex justify-between text-[10px] font-label-caps text-on-surface-variant opacity-50 mt-1">
+<span>0.5x</span>
+<span>1.0x</span>
+<span>2.0x</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Audio Subsystems -->
+<section class="flex flex-col gap-4">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant border-b border-surface-variant pb-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">volume_up</span> Audio Subsystems
+                    </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- SFX Toggle -->
+<div class="flex justify-between items-center p-3 border border-outline-variant/30 bg-surface-container/20 hover:bg-surface-container/40 transition-colors">
+<span class="font-label-caps text-label-caps text-primary">Terminal SFX</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-none border border-outline-variant bg-surface-dim appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:bg-transparent" id="toggle-sfx" name="toggle-sfx" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-5 rounded-none bg-surface-container-high cursor-pointer border border-outline-variant transition-all duration-200 before:absolute before:content-[''] before:w-5 before:h-5 before:border before:border-outline-variant before:bg-outline-variant before:transition-all before:duration-200 before:-left-5 checked:before:left-0" for="toggle-sfx"></label>
+</div>
+</div>
+<!-- Music Toggle -->
+<div class="flex justify-between items-center p-3 border border-outline-variant/30 bg-surface-container/20 hover:bg-surface-container/40 transition-colors">
+<span class="font-label-caps text-label-caps text-primary">Synthware Track</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-none border border-outline-variant bg-surface-dim appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200 checked:bg-transparent" id="toggle-music" name="toggle-music" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-5 rounded-none bg-surface-container-high cursor-pointer border border-outline-variant transition-all duration-200 before:absolute before:content-[''] before:w-5 before:h-5 before:border before:border-outline-variant before:bg-outline-variant before:transition-all before:duration-200 before:-left-5 checked:before:left-0" for="toggle-music"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Input Schematics -->
+<section class="flex flex-col gap-4">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant border-b border-surface-variant pb-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">keyboard</span> Input Schematics
+                    </h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Lane Switch Guide -->
+<div class="flex flex-col items-center justify-center p-4 border border-outline-variant/30 bg-surface-container/20 gap-2">
+<div class="flex gap-2">
+<div class="w-8 h-8 border border-primary text-primary flex items-center justify-center font-label-caps text-label-caps bg-surface-dim shadow-[inset_0_0_8px_rgba(0,219,233,0.2)]">A</div>
+<div class="w-8 h-8 border border-primary text-primary flex items-center justify-center font-label-caps text-label-caps bg-surface-dim shadow-[inset_0_0_8px_rgba(0,219,233,0.2)]">D</div>
+</div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">LANE SHIFT [L/R]</span>
+</div>
+<!-- Pause Guide -->
+<div class="flex flex-col items-center justify-center p-4 border border-outline-variant/30 bg-surface-container/20 gap-2">
+<div class="h-8 px-4 border border-secondary text-secondary flex items-center justify-center font-label-caps text-label-caps bg-surface-dim shadow-[inset_0_0_8px_rgba(255,172,232,0.2)]">ESC</div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">SYSTEM HALT</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Actions -->
+<footer class="border-t border-primary/20 px-gutter py-4 bg-surface-container-low/60 flex flex-wrap gap-4 items-center justify-between mt-auto">
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-error transition-colors px-4 py-2 border border-transparent hover:border-error/50 flex items-center gap-2 group">
+<span class="material-symbols-outlined text-[16px] group-hover:text-error">restore</span>
+                    FACTORY RESET
+                </button>
+<div class="flex gap-4">
+<button class="font-label-caps text-label-caps text-primary border border-primary px-6 py-2 hover:bg-primary/10 transition-colors flex items-center gap-2 active:scale-95">
+<span class="material-symbols-outlined text-[16px]">close</span>
+                        ABORT
+                    </button>
+<button class="font-label-caps text-label-caps bg-primary text-on-primary px-6 py-2 neon-glow-primary hover:bg-primary-fixed transition-colors flex items-center gap-2 font-bold active:scale-95">
+<span class="material-symbols-outlined text-[16px]">save</span>
+                        INITIATE SAVE
+                    </button>
+</div>
+</footer>
+</main>
+</div>
+<script>
+        // Simple interactions for sliders
+        const diffSlider = document.getElementById('difficulty-slider');
+        const diffVal = document.getElementById('difficulty-val');
+        const diffLabels = ['Lite', 'Standard', 'Hardcore'];
+        
+        diffSlider.addEventListener('input', (e) => {
+            const val = parseInt(e.target.value);
+            diffVal.textContent = diffLabels[val - 1];
+            if(val === 3) diffVal.className = 'text-error';
+            else if(val === 1) diffVal.className = 'text-outline';
+            else diffVal.className = 'text-secondary';
+        });
+
+        const speedSlider = document.getElementById('speed-slider');
+        const speedVal = document.getElementById('speed-val');
+        
+        speedSlider.addEventListener('input', (e) => {
+            speedVal.textContent = parseFloat(e.target.value).toFixed(1) + 'x';
+        });
+    </script>
+</body></html>

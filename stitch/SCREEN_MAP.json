@@ -1,0 +1,20 @@
+[
+  {
+    "screenId": "f7ad325d5b2c43d79a8fd9879b17dc21",
+    "name": "Game Settings - RailPulse Lite",
+    "type": "settings",
+    "description": "Game Settings - RailPulse Lite screen",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  },
+  {
+    "screenId": "c1481ad81b5b42c890b3ff12b39608a8",
+    "name": "Gameplay - RailPulse Lite",
+    "type": "game",
+    "description": "Gameplay - RailPulse Lite screen",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  }
+]
